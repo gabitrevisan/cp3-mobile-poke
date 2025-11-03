@@ -73,12 +73,12 @@ O uso de qualquer outra credencial resultará em um alerta de erro.
 
 ## Evidências de Execução 📸
 
-| Tela de Home | Tela de Login |
+| Evidencia 1 | Evidencia 2 |
 | :---: | :---: |
 | <img src="../fotos/evidencia1.png" width="300"> | <img src="../fotos/evidencia2.png" width="300"> |
-| **Tela "Sobre"** | **Lista de Pokémon (Tela Principal)** |
+| **Evidencia 3** | **Evidencia 4** |
 | <img src="../fotos/evidencia3.png" width="300"> | <img src="../fotos/evidencia4.png" width="300"> |
-| **Detalhes do Pokémon (Início)** | **Detalhes do Pokémon (Scroll)** |
+| **Evidencia 5** |
 | <img src="../fotos/evidencia5.png" width="300"> |
 
 ## Desenvolvido por...
